@@ -125,7 +125,6 @@
         )
     )
 )
-
 ;; Confirm cross-chain transfer completion (called by validators)
 (define-public (confirm-transfer 
     (transfer-id uint) 
