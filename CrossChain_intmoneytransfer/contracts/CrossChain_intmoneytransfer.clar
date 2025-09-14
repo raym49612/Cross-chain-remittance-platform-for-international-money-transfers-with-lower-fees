@@ -169,7 +169,6 @@
         )
     )
 )
-
 ;; Refund expired transfers
 (define-public (refund-transfer (transfer-id uint))
     (let
