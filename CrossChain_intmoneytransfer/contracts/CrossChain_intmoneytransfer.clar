@@ -53,7 +53,6 @@
     { validator: principal }
     { is-active: bool, confirmations: uint }
 )
-
 ;; Transfer confirmations from validators
 (define-map transfer-confirmations
     { transfer-id: uint, validator: principal }
