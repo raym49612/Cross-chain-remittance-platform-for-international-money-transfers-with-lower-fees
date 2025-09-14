@@ -201,7 +201,6 @@
         (ok true)
     )
 )
-
 ;; Emergency cancel by sender (before confirmation)
 (define-public (cancel-transfer (transfer-id uint))
     (let
