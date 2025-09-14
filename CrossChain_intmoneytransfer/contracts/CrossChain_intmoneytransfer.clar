@@ -60,7 +60,6 @@
 )
 
 ;; Public Functions
-
 ;; Initialize a cross-chain remittance transfer
 (define-public (initiate-transfer 
     (recipient-address (buff 64))
