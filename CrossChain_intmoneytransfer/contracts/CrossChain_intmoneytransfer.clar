@@ -336,7 +336,6 @@
         count
     )
 )
-
 ;; Initialize contract with owner as first validator
 (map-set validators
     { validator: CONTRACT_OWNER }
